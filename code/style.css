@@ -1,23 +1,7 @@
 body{
-    /* background-color: black;
-    color: white;        */
+    /* background-color: black; */
+    /* color: white;        */
 }
-.border{
-    border: 2px solid red;
-}
-
-.flex{
-    display: flex;
-
-    .justify-center{
-        justify-content: center; 
-    }
-
-    .items-center{
-        align-items: center;
-    }
-}
-    
 
 .left{
     width: 25vw;
@@ -26,3 +10,9 @@ body{
 .right{
     width: 75vw;
 }
+
+.home ul li{
+    display: flex;
+width: 14px;
+list-style: none;
+};
